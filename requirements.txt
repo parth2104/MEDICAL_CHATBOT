@@ -4,3 +4,4 @@ langchain_huggingface
 langchain_community
 langchain_openai
 pypdf
+sentence-transformers
